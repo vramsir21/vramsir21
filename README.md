@@ -5,30 +5,6 @@ Membangun aplikasi web operasional: sistem informasi, manajemen data, dan toolin
 
 ---
 
-## Proyek Unggulan
-
-### 🍳 [Isi Kulkas Chef](https://github.com/vramsir21/Isi-Kulkas-Chef)
-Manajemen bahan makanan rumah tangga — lacak stok, tanggal kedaluwarsa, dan rencana masak.
-`PHP` `CodeIgniter` `MySQL`
-
-### 💰 [Smart Money Tracker](https://github.com/vramsir21/Smart-Money-Tracker)
-Pencatatan pemasukan dan pengeluaran dengan alur transaksi dan laporan ringkas.
-`PHP` `CodeIgniter` `MySQL`
-
-### 🚿 [KendaliKita](https://github.com/vramsir21/kendalikita_app)
-Dashboard monitoring dan kontrol pompa air otomatis dengan penjadwalan serta log aktivitas.
-`PHP` `CodeIgniter` `Bootstrap 5`
-
-### 🌱 [Smart Siram](https://github.com/vramsir21/siram_tanam_app)
-Penjadwalan penyiraman tanaman otomatis dan manual untuk rumah tangga dan prototipe IoT.
-`PHP` `CodeIgniter`
-
-### 🖥️ [ZAMPP](https://github.com/semutdev/zampp) `fork`
-Platform Apache/MySQL/PHP zero-config untuk macOS — alternatif ringan MAMP/XAMPP.
-`Go` `Wails` `macOS`
-
----
-
 ## Keahlian
 
 | Area | Detail |
